@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "9EC34C78-545F-4DC3-9985-B2B6A1FBD9C5",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:WellnessApp.xcodeproj",
+        "identifier" : "201EAB722EBD34BD00DF2844",
+        "name" : "WellnessAppTests"
+      }
+    }
+  ],
+  "version" : 1
+}
